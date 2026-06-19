@@ -27,6 +27,13 @@ This project serves as a practical reference implementation for the new **Androi
 * **System Integration:** Natively hooks into Android 14's Credential Provider Service.
 * **Zero-Trust UI:** Hardened against state-leakage and UUID exposure during the FIDO2/WebAuthn handshake.
 
+## 📥 Download & Try it Out!
+Want to test the app without building it from source? 
+
+You can download the latest pre-compiled Android `APK` directly from the **[Releases](../../releases)** section on the right side of this page. 
+
+Download it, install it on your device, and let me know how the local FIDO2 handshake works for you! If you run into any bugs or have ideas for improvements, please drop a note in the Issues tab.
+
 ## 🤝 Let's Build Together
 I am actively exploring the local-first security space and always open to new ideas, insights, and architectural discussions. 
 

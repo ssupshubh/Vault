@@ -1,4 +1,4 @@
-package com.example.mycredman
+package com.example.vault
 
 import android.app.Activity
 import android.content.Intent
@@ -41,7 +41,7 @@ import java.util.UUID
 
 class PasskeyActionActivity : AppCompatActivity() {
 
-    private val EXTRA_KEY_ACCOUNT_ID = "com.example.mycredman.extra.EXTRA_KEY_ACCOUNT_ID"
+    private val EXTRA_KEY_ACCOUNT_ID = "com.example.vault.extra.EXTRA_KEY_ACCOUNT_ID"
 
     @OptIn(ExperimentalMaterial3Api::class)
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -61,7 +61,7 @@ class PasskeyActionActivity : AppCompatActivity() {
         var getClientDataHash by mutableStateOf<ByteArray?>(null)
         var passkeys by mutableStateOf<List<PasskeyEntity>>(emptyList())
 
-        if (intent != null && intent.action == "com.example.mycredman.action.CREATE_PASSKEY") {
+        if (intent != null && intent.action == "com.example.vault.action.CREATE_PASSKEY") {
             requestType = "CREATE"
             val request = PendingIntentHandler.retrieveProviderCreateCredentialRequest(intent)
             createAccountId = intent.getStringExtra(EXTRA_KEY_ACCOUNT_ID)
@@ -75,7 +75,7 @@ class PasskeyActionActivity : AppCompatActivity() {
                 domain = creationOptions.rp.name
                 userName = creationOptions.user.displayName
             }
-        } else if (intent != null && intent.action == "com.example.mycredman.action.GET_PASSKEY") {
+        } else if (intent != null && intent.action == "com.example.vault.action.GET_PASSKEY") {
             requestType = "GET"
             val getRequest = PendingIntentHandler.retrieveProviderGetCredentialRequest(intent)
             val publicKeyRequests = getRequest!!.credentialOptions as List<GetPublicKeyCredentialOption>

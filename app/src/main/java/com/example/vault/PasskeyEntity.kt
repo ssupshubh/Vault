@@ -1,4 +1,4 @@
-package com.example.mycredman
+package com.example.vault
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey

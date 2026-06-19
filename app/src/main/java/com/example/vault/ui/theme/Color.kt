@@ -1,4 +1,4 @@
-package com.example.mycredman.ui.theme
+package com.example.vault.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

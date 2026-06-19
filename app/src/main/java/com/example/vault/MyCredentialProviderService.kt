@@ -1,4 +1,4 @@
-package com.example.mycredman
+package com.example.vault
 
 import android.app.PendingIntent
 import android.content.Intent
@@ -27,11 +27,11 @@ import androidx.credentials.webauthn.PublicKeyCredentialRequestOptions
 
 class MyCredentialProviderService: androidx.credentials.provider.CredentialProviderService() {
 
-    private val CREATE_PASSKEY_INTENT = "com.example.mycredman.action.CREATE_PASSKEY"
+    private val CREATE_PASSKEY_INTENT = "com.example.vault.action.CREATE_PASSKEY"
     private val PERSONAL_ACCOUNT_ID= "PERSONAL_ACCOUNT_ID"
     private val FAMILY_ACCOUNT_ID="FAMILY_ACCOUNT_ID"
-    private val EXTRA_KEY_ACCOUNT_ID  = "com.example.mycredman.extra.EXTRA_KEY_ACCOUNT_ID"
-    private val UNLOCK_PASSKEY_INTENT = "com.example.mycredman.action.GET_PASSKEY"
+    private val EXTRA_KEY_ACCOUNT_ID  = "com.example.vault.extra.EXTRA_KEY_ACCOUNT_ID"
+    private val UNLOCK_PASSKEY_INTENT = "com.example.vault.action.GET_PASSKEY"
     private val unlockEntryTitle = "Authenticate to continue"
 
     // https://developer.android.com/training/sign-in/credential-provider#handle-queries-passkey-creation
@@ -147,7 +147,7 @@ class MyCredentialProviderService: androidx.credentials.provider.CredentialProvi
     companion object {
         // These intent actions are specified for corresponding activities
         // that are to be invoked through the PendingIntent(s)
-        private const val GET_PASSKEY_INTENT_ACTION = "com.example.mycredman.action.GET_PASSKEY"
+        private const val GET_PASSKEY_INTENT_ACTION = "com.example.vault.action.GET_PASSKEY"
         private const val GET_PASSWORD_INTENT_ACTION = "PACKAGE_NAME.GET_PASSWORD"
 
     }

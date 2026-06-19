@@ -1,4 +1,4 @@
-package com.example.mycredman
+package com.example.vault
 
 import androidx.room.Dao
 import androidx.room.Insert

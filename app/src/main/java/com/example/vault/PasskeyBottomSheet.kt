@@ -1,4 +1,4 @@
-package com.example.mycredman
+package com.example.vault
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable

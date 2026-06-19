@@ -1,4 +1,4 @@
-package com.example.mycredman
+package com.example.vault
 
 import android.content.Context
 import java.security.KeyPair

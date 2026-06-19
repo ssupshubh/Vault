@@ -1,4 +1,4 @@
-package com.example.mycredman
+package com.example.vault
 
 import android.content.Intent
 import android.os.Bundle
@@ -27,7 +27,6 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat.startActivity
-import com.example.mycredman.ui.theme.MyCredManTheme
 
 
 class CredentialDetailsActivity : ComponentActivity() {
@@ -44,7 +43,7 @@ class CredentialDetailsActivity : ComponentActivity() {
 
 
         setContent {
-            MyCredManTheme {
+            VaultTheme {
                 // A surface container using the 'background' color from the theme
                 Surface(
                     modifier = Modifier.fillMaxSize(),
@@ -137,7 +136,7 @@ fun CredentialEntry(name: String, url: String, id: String, credentialId: ByteArr
 @Preview(showBackground = true)
 @Composable
 fun GreetingPreview() {
-    MyCredManTheme {
+    VaultTheme {
         CredentialEntry("Android", "example.com", "apple", byteArrayOf())
     }
 }
